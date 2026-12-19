@@ -1,0 +1,114 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: grey;
+    color: black;
+}
+
+nav {
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    width: 800px;
+    margin: 20px auto;
+}
+
+#top {
+    width: 800px;
+    margin: 20px auto;
+}
+
+#top main {
+    width: auto;
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+    color: black;
+}
+
+img {
+    border: 1px solid black;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+.carte {
+    position: relative;
+    width: 867px;
+    margin:auto;
+}
+
+.carte a {
+    position: absolute;
+}
+
+.logo {
+    width: 40px;
+    border: none;
+}
+
+.ugc {
+    left: 509px;
+    top: 474px;
+}
+
+.gare {
+    left: 422px;
+    top: 453px;
+}
+
+.fitness {
+    left: 381px;
+    top: 376px;
+}
+
+.lycee {
+    left: 433px;
+    top: 50px;
+}
+
+.biblio {
+    left: 263px;
+    top: 302px;
+}
+
+video {
+    align-items: center;
+    display: block;
+    margin: 20px auto;
+}
+
+audio {
+    display: block;
+    margin: 20px auto;
+}
+
+iframe {
+    display: block;
+    margin: 20px auto;
+    border: none;
+}
